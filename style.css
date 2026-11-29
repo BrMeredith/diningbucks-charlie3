@@ -1,33 +1,264 @@
-body {
-    margin: 0px;
+.jonah-ferrell-budget {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1525px;
+  min-height: 792px;
+  position: relative;
 }
-.content {
-    margin: 20px;
+
+.jonah-ferrell-budget .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1525px;
+  height: 92px;
+  background-color: #de2f2f;
 }
-main{
-    margin-left: 20px;
-    margin-right: 20px;
+
+.jonah-ferrell-budget .ellipse {
+  position: absolute;
+  top: 7px;
+  left: 12px;
+  width: 76px;
+  height: 76px;
+  background-color: #ffffff;
+  border-radius: 38px;
 }
-h1{
-    text-align: center;
+
+.jonah-ferrell-budget .OIP {
+  position: absolute;
+  top: 18px;
+  left: 26px;
+  width: 48px;
+  height: 54px;
+  aspect-ratio: 0.9;
+  object-fit: cover;
 }
-.navbar ul{
-    list-style-type: none;
-    background-color: hsl(0, 90%, 42%);S
-    padding: 0px;
-    margin: 0px;
-    overflow: hidden;
+
+.jonah-ferrell-budget .navbar {
+  display: flex;
+  width: 1239px;
+  height: 77px;
+  align-items: center;
+  gap: 27px;
+  position: absolute;
+  top: calc(50.00% - 389px);
+  left: 110px;
 }
-.navbar a{
-    color: black;
-    text-decoration: none;
-    padding: 15px;
-    display: block;
-    text-align: center;
+
+.jonah-ferrell-budget .text-wrapper {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
 }
-.navbar a:hover{
-    background-color: rgb(141, 7, 7);
+
+.jonah-ferrell-budget .frame {
+  display: flex;
+  flex-direction: column;
+  width: 149px;
+  height: 88px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 44px 54px;
+  position: absolute;
+  top: 2px;
+  left: 1355px;
+  background-color: #d9d9d9;
+  border-radius: 90px;
 }
-.navbar li{
-    float: left;
+
+.jonah-ferrell-budget .div {
+  position: relative;
+  width: fit-content;
+  margin-top: -15.5px;
+  margin-bottom: -13.5px;
+  margin-left: -28.5px;
+  margin-right: -28.5px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.jonah-ferrell-budget .text-wrapper-2 {
+  position: absolute;
+  top: 125px;
+  left: 648px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.jonah-ferrell-budget .text-wrapper-3 {
+  position: absolute;
+  top: 492px;
+  left: 561px;
+  width: 285px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.jonah-ferrell-budget .text-wrapper-4 {
+  position: absolute;
+  top: 265px;
+  left: 920px;
+  width: 82px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.jonah-ferrell-budget .text-wrapper-5 {
+  position: absolute;
+  top: 265px;
+  left: 696px;
+  width: 206px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.jonah-ferrell-budget .text-wrapper-6 {
+  top: 356px;
+  left: 937px;
+  width: 65px;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.jonah-ferrell-budget .text-wrapper-7 {
+  position: absolute;
+  top: 356px;
+  left: 792px;
+  width: 112px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.jonah-ferrell-budget .text-wrapper-8 {
+  top: 401px;
+  left: 956px;
+  width: 46px;
+  text-decoration: underline;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.jonah-ferrell-budget .text-wrapper-9 {
+  position: absolute;
+  top: 401px;
+  left: 623px;
+  width: 281px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.jonah-ferrell-budget .text-wrapper-10 {
+  top: 310px;
+  left: 940px;
+  width: 62px;
+  position: absolute;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.jonah-ferrell-budget .text-wrapper-11 {
+  position: absolute;
+  top: 310px;
+  left: 523px;
+  width: 384px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.jonah-ferrell-budget .rectangle-2 {
+  position: absolute;
+  top: 528px;
+  left: 561px;
+  width: 404px;
+  height: 83px;
+  background-color: #d9d9d9;
+}
+
+.jonah-ferrell-budget .rectangle-3 {
+  position: absolute;
+  top: 661px;
+  left: 697px;
+  width: 131px;
+  height: 49px;
+  background-color: #d9d9d9;
+  border-radius: 90px;
+}
+
+.jonah-ferrell-budget .text-wrapper-12 {
+  position: absolute;
+  top: 671px;
+  left: 735px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
 }
